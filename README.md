@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *sometimes, the people you expect to kick you when you're down will be the ones to help you get back up.*
+> *maintain a long term outlook in all endeavors.*
 
 </div>
 <!-- quote-end -->
