@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *maintain a long term outlook in all endeavors.*
+> *knowledge becomes evil if the aim be not virtuous.*
 
 </div>
 <!-- quote-end -->
