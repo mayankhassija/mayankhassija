@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *knowledge becomes evil if the aim be not virtuous.*
+> *the cost of a thing is the amount of what i will call life which is required to be exchanged for it, immediately or in the long run.*
 
 </div>
 <!-- quote-end -->
