@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *the cost of a thing is the amount of what i will call life which is required to be exchanged for it, immediately or in the long run.*
+> *knowing others is intelligence; knowing yourself is true wisdom. mastering others is strength; mastering yourself is true power.*
 
 </div>
 <!-- quote-end -->
