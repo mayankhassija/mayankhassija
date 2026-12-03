@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *knowing others is intelligence; knowing yourself is true wisdom. mastering others is strength; mastering yourself is true power.*
+> *the measure of a man's real character is what he would do if he knew he never would be found out.*
 
 </div>
 <!-- quote-end -->
