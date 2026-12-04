@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *the measure of a man's real character is what he would do if he knew he never would be found out.*
+> *everything in the universe expands and that includes the ideas you allow in your head.*
 
 </div>
 <!-- quote-end -->
