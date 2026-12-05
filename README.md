@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *everything in the universe expands and that includes the ideas you allow in your head.*
+> *believe nothing, no matter where you read it, or who said it, no matter if i have said it, unless it agrees with your own reason and your own common sense.*
 
 </div>
 <!-- quote-end -->
