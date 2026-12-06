@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *believe nothing, no matter where you read it, or who said it, no matter if i have said it, unless it agrees with your own reason and your own common sense.*
+> *it ain't what you don't know that gets you into the most trouble. it's what you know for sure that just ain't so.*
 
 </div>
 <!-- quote-end -->
