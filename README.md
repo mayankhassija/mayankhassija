@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *it ain't what you don't know that gets you into the most trouble. it's what you know for sure that just ain't so.*
+> *a little thought and a little kindness are often worth more than a great deal of money.*
 
 </div>
 <!-- quote-end -->
