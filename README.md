@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *a little thought and a little kindness are often worth more than a great deal of money.*
+> *if past history was all there was to the game, the richest people would be librarians.*
 
 </div>
 <!-- quote-end -->
