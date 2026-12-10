@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *have strict and total respect for other people's property.*
+> *what lies behind us and what lies ahead of us are tiny matters compared to what lives within us.*
 
 </div>
 <!-- quote-end -->
