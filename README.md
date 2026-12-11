@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *what lies behind us and what lies ahead of us are tiny matters compared to what lives within us.*
+> *faith must be enforced by reason... when faith becomes blind it dies.*
 
 </div>
 <!-- quote-end -->
