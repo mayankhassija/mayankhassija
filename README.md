@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *faith must be enforced by reason... when faith becomes blind it dies.*
+> *we will have to repent in this generation not merely for the vitriolic words and actions of the bad people, but for the appalling silence of the good people.*
 
 </div>
 <!-- quote-end -->
