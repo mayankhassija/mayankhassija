@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *we will have to repent in this generation not merely for the vitriolic words and actions of the bad people, but for the appalling silence of the good people.*
+> *life is just a chance to grow a soul.*
 
 </div>
 <!-- quote-end -->
