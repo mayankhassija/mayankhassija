@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *life is just a chance to grow a soul.*
+> *one cannot help but be in awe when he contemplates the mysteries of eternity, of life, of the marvelous structure of reality.*
 
 </div>
 <!-- quote-end -->
