@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *one cannot help but be in awe when he contemplates the mysteries of eternity, of life, of the marvelous structure of reality.*
+> *great spirits have always encountered violent opposition from mediocre minds.*
 
 </div>
 <!-- quote-end -->
