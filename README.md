@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *great spirits have always encountered violent opposition from mediocre minds.*
+> *there is no reality, only perception.*
 
 </div>
 <!-- quote-end -->
