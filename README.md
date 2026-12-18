@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *football is a great deal like life in that it teaches that work, sacrifice, perseverance, competitive drive, selflessness and respect for authority is the price each and every one of us must pay to achieve any goal that is worthwhile.*
+> *let your pledged word be forever sacred.*
 
 </div>
 <!-- quote-end -->
