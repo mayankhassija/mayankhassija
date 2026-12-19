@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *let your pledged word be forever sacred.*
+> *outside of yourself, you control nothing… but you can manage anything.*
 
 </div>
 <!-- quote-end -->
