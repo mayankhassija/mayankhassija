@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *outside of yourself, you control nothing… but you can manage anything.*
+> *whoever is careless with the truth in small matters cannot be trusted with important matters.*
 
 </div>
 <!-- quote-end -->
