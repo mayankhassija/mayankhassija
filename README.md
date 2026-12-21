@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *whoever is careless with the truth in small matters cannot be trusted with important matters.*
+> *do good to your friends to keep them, to your enemies to win them.*
 
 </div>
 <!-- quote-end -->
