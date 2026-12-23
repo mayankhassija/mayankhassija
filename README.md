@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *dream more while you are awake.*
+> *put the magical power of compound interest to work with every available dollar.*
 
 </div>
 <!-- quote-end -->
