@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *put the magical power of compound interest to work with every available dollar.*
+> *nothing in the affairs of men is worthy of great anxiety.*
 
 </div>
 <!-- quote-end -->
