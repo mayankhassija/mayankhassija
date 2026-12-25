@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *nothing in the affairs of men is worthy of great anxiety.*
+> *persistence – the sustained effort necessary to induce faith. (step #8 to success.) persistent people begin their success where others end in failure.*
 
 </div>
 <!-- quote-end -->
