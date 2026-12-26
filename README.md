@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *persistence – the sustained effort necessary to induce faith. (step #8 to success.) persistent people begin their success where others end in failure.*
+> *i have been up against tough competition all my life. i wouldn't know how to get along without it.*
 
 </div>
 <!-- quote-end -->
