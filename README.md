@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *i have been up against tough competition all my life. i wouldn't know how to get along without it.*
+> *a little thought and a little kindness are often worth more than a great deal of money.*
 
 </div>
 <!-- quote-end -->
