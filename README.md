@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *a little thought and a little kindness are often worth more than a great deal of money.*
+> *necessity is the mother of taking chances.*
 
 </div>
 <!-- quote-end -->
