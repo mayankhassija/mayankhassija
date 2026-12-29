@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *necessity is the mother of taking chances.*
+> *take good care of those you love.*
 
 </div>
 <!-- quote-end -->
