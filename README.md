@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *take good care of those you love.*
+> *old age is like everything else. to make a success of it, you've got to start young.*
 
 </div>
 <!-- quote-end -->
