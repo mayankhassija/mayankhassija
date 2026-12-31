@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *old age is like everything else. to make a success of it, you've got to start young.*
+> *we are not even close to finishing the basic dream of what the pc can be.*
 
 </div>
 <!-- quote-end -->
