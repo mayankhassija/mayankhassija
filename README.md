@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *we are not even close to finishing the basic dream of what the pc can be.*
+> *calmness of mind is one of the beautiful jewels of wisdom.*
 
 </div>
 <!-- quote-end -->
