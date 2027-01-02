@@ -8,7 +8,7 @@
 <!-- quote-start -->
 <div align="center">
 
-> *calmness of mind is one of the beautiful jewels of wisdom.*
+> *there are no rules of architecture for a castle in the clouds.*
 
 </div>
 <!-- quote-end -->
